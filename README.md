@@ -1,2 +1,0 @@
-# Quater-Scripts
-BuoyantSinShluhi
